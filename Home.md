@@ -32,5 +32,6 @@ We're just getting started, for now just a few details.
 ---
 
 [Poolside Manor](property_poolside_manor)
+[Rainbow Towers](property_rainbow_towers)
 
 ### More TBA...
