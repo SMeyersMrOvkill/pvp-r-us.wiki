@@ -15,7 +15,18 @@ We're just getting started, for now just a few details.
 # Warps
 ---
 
-[Emily's Tube](warp_emilys_tube)
+## Emily's Tube
+
+---
+
+![2024-09-17_21 08 57](https://github.com/user-attachments/assets/0ee2c7ac-c70b-4135-8cdd-7d610b3ec9ee)
+
+**Location** : `910 41 -177`
+
+**Description** : Emily's Tube is a tubular line structure in which players may interact. It's meant to be a friendly atmosphere, but ya know. PVP Server. $#!7 will get ****** up.
+
+---
+
 
 # Properties for Lease
 ---
