@@ -28,6 +28,12 @@ We're just getting started, for now just a few details.
 ---
 ## The Food Mart
 
+pls add a photo here
+
+**Location** : xyz 
+
+**Description** : Hungry? Well check out the food market and treat yourself with a variety of foods. Buy food with gold nuggets and donate gold nuggets to the store to get luck points, which allows you to buy special objects with the points.
+
 # Properties for Lease
 ---
 
