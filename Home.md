@@ -35,6 +35,6 @@ We're just getting started, for now just a few details.
 
 [Rainbow Towers](property_rainbow_towers)
 
-[The castle](property_castle)
+[The Castle](property_castle)
 
 ### More TBA...
